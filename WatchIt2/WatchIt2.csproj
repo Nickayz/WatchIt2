@@ -18,11 +18,11 @@
 	</PropertyGroup>
 
 	<PropertyGroup>
-		<AssemblyVersion>2.0.1</AssemblyVersion>
+		<AssemblyVersion>2.0.2</AssemblyVersion>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)' == 'Stable Release' OR '$(Configuration)' == 'Stable Debug'">
-		<AssemblyVersion>2.0.1</AssemblyVersion>
+		<AssemblyVersion>2.0.2</AssemblyVersion>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Stable Release|AnyCPU'">
@@ -147,19 +147,19 @@
 	<ItemGroup>
 		<PackageReference Include="CitiesHarmony.API" Version="2.2.0" />
 		<Reference Include="Assembly-CSharp">
-			<Private>False</Private>
+			<HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\Assembly-CSharp.dll</HintPath>		
 		</Reference>
 		<Reference Include="ColossalManaged">
-			<Private>False</Private>
+			<HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll</HintPath>		
 		</Reference>
 		<Reference Include="ICities">
-			<Private>False</Private>
+			<HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\ICities.dll</HintPath>		
 		</Reference>
 		<Reference Include="UnityEngine">
-			<Private>False</Private>
+			<HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.dll</HintPath>		
 		</Reference>
 		<Reference Include="UnityEngine.UI">
-			<Private>False</Private>
+			<HintPath>E:\SteamLibrary\steamapps\common\Cities_Skylines\Cities_Data\Managed\UnityEngine.dll</HintPath>
 		</Reference>
 		<Reference Include="System.Xml.Linq">
 			<Private>true</Private>
